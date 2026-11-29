@@ -17,9 +17,9 @@ width="250"
 height="200"
 />
 <img
-src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif"
+src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/200.gif"
 alt="Cat GIF"
-width="350"
+width="200"
 height="200"
 />
 <img
