@@ -9,19 +9,26 @@ When I'm not coding, you might find me running through a park, drawing inspirati
 
 ###
 
-<table style="width: 100%; text-align: center;">
-    <tr>
-        <td style="width: 25%;">
-            <img src="https://media.giphy.com/media/XmBwOQ9YpXNoCzaPOE/giphy.gif" alt="Sonic GIF" width="250" height="200"/>
-        </td>
-        <td style="width: 50%;">
-            <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" alt="Cat GIF" width="350" height="200"/>
-        </td>
-        <td style="width: 25%;">
-            <img src="https://media.giphy.com/media/65VBy9Ccvyww9or9IR/giphy.gif" alt="Fortnite GIF" width="250" height="200"/>
-        </td>
-    </tr>
-</table>
+<p align="center">
+<img
+src="https://media.giphy.com/media/XmBwOQ9YpXNoCzaPOE/giphy.gif"
+alt="Sonic GIF"
+width="250"
+height="200"
+/>
+<img
+src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif"
+alt="Cat GIF"
+width="350"
+height="200"
+/>
+<img
+src="https://media.giphy.com/media/65VBy9Ccvyww9or9IR/giphy.gif"
+alt="Fortnite GIF"
+width="250"
+height="200"
+/>
+</p>
 
 ## 🎨 My Projects:
 Here are some of my favorite projects that I have worked on:
