@@ -12,13 +12,13 @@ When I'm not coding, you might find me running through a park, drawing inspirati
 <table style="width: 100%; text-align: center;">
     <tr>
         <td style="width: 25%;">
-            <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" alt="Cat GIF" style="width: 250px; height: 200px;" />
+            <img src="https://media.giphy.com/media/XmBwOQ9YpXNoCzaPOE/giphy.gif" alt="Sonic GIF" width="250" height="200"/>
         </td>
         <td style="width: 50%;">
-            <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmI1ajE0NzQyZ3FibWE5ZzEyOWZ1Z2VveGo1bnBrbXRxdHJlbWx2NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Fr5LA2RCQbnVp74CxH/giphy.gif" alt="Runner GIF" style="width: 500px; height: 200px;" />
+            <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" alt="Cat GIF" width="350" height="200"/>
         </td>
         <td style="width: 25%;">
-            <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnJmbW5sNDRpZTFxZ2gzY3AxbjQ0aWcwZHR3YmVwendreHN2c2ZmZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iDCsriNfHICAlthV2q/giphy.gif" alt="Subway Surfers Icon" style="width: 250px; height: 200px;" />
+            <img src="https://media.giphy.com/media/65VBy9Ccvyww9or9IR/giphy.gif" alt="Fortnite GIF" width="250" height="200"/>
         </td>
     </tr>
 </table>
